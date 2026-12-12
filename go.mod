@@ -3,7 +3,7 @@ module github.com/zugcat/zrpc
 go 1.27.1
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/stretchr/testify v1.12.1
 	github.com/zugcat/zob v0.0.0-20261003052222-0c7336146893
 	golang.org/x/sync v0.24.0
